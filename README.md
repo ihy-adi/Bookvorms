@@ -11,3 +11,7 @@ Hi its adi, what this is about in my own words:
 
     We connect you with someone, based off of what you have read, the genres, which books you want to read, which book you're reading, and you're stuck with the person. Hopefully for eternity, if not, after a few days we will ask you some questions, and we try to put you with someone else.
 }
+
+
+
+## A dating app that matches people based on the content they consume.
